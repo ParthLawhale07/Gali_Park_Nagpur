@@ -3,9 +3,9 @@
 **Making Nagpur's hidden side-lane parking visible, trusted and used.**
 
 ## The problem
-On Nagpur's busy main streets (Sitabuldi, Dharampeth, Sadar), vehicles park along the kerb and choke traffic, while legal parking space in nearby side lanes sits empty. Drivers don't know it exists, can't tell if it's free, and don't trust it.
+On Nagpur's busy main streets (Sitabuldi,Dharampeth, Sadar), vehicles park along the kerb and choke traffic, while legal parking space in nearby side lanes sits empty. Drivers don't know it exists, can't tell if it's free, and don't trust it.
 
-## Our solution
+## Our solution  
 GaliPark works in three layers:
 1. **Ground layer:** surveyed, legally cleared side lanes with clear signboards and QR codes, plus "Parking behind" guide boards on the main street.
 2. **Information layer:** availability through WhatsApp, QR scan, missed call and Google Maps, in Marathi, Hindi and English. No app download needed.
